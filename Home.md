@@ -1,4 +1,4 @@
-![image.png](/img/projectflow.png)
+![image.png](img/projectflow.png)
 
 重要时间节点（如有紧急需求插入可对应微调）：
 1.发版上线时间点：迭代第二周周四下班前
